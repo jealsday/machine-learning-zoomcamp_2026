@@ -1,3 +1,15 @@
 .venv
 venv/
 env/
+
+__pycache__/
+.ipynb_checkpoints/
+
+# homework 8: downloaded dataset
+homework/08-deep-learning/data/
+*.zip
+
+# homework 9: downloaded reference assets
+*.onnx
+*.onnx.data
+homework/09-serverless/sample.jpeg
